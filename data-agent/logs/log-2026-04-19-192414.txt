@@ -1,0 +1,9 @@
+[2026-04-19 19:24:14] [INFO] Run started | context={"run_started_at": "2026-04-19T19:24:14.916421"}
+[2026-04-19 19:24:14] [INFO] Configuration loaded | context={"host": "maps-data.p.rapidapi.com", "params": {"country": "us", "lang": "en", "lat": 51.5072, "limit": 10, "lng": 0.12, "offset": 0, "query": "restaurant", "zoom": 13}, "path": "/searchmaps.php", "timeout_seconds": 30}
+[2026-04-19 19:24:14] [INFO] Sending API request | context={"host": "maps-data.p.rapidapi.com", "params": {"country": "us", "lang": "en", "lat": 51.5072, "limit": 10, "lng": 0.12, "offset": 0, "query": "restaurant", "zoom": 13}, "path": "/searchmaps.php"}
+[2026-04-19 19:24:18] [INFO] Received API response | context={"reason": "OK", "status_code": 200}
+[2026-04-19 19:24:18] [INFO] Parsed API payload | context={"api_status": "ok", "captured_fields": ["phone_number", "place_link", "website", "name"], "raw_count": 10}
+[2026-04-19 19:24:18] [INFO] Deduplication completed | context={"deduped_count": 10, "raw_count": 10, "removed_by_fingerprint": 0, "removed_by_phone_number": 0, "removed_by_website": 0, "removed_count": 0}
+[2026-04-19 19:24:18] [INFO] Saved run output | context={"deduped_count": 10, "output_path": "E:\\openclaw\\skills\\data-agent\\data\\2026-04-19_192414\\2026-04-19-192414-restaurant.json"}
+[2026-04-19 19:24:18] [INFO] Run completed successfully
+[2026-04-19 19:24:18] [INFO] Run ended

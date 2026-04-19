@@ -1,0 +1,88 @@
+{
+  "run_started_at": "2026-04-19T19:24:14.916421",
+  "run_finished_at": "2026-04-19T19:24:18.211354",
+  "query": "restaurant",
+  "request_params": {
+    "query": "restaurant",
+    "limit": 10,
+    "country": "us",
+    "lang": "en",
+    "lat": 51.5072,
+    "lng": 0.12,
+    "offset": 0,
+    "zoom": 13
+  },
+  "api_status": "ok",
+  "http_status": 200,
+  "http_reason": "OK",
+  "raw_count": 10,
+  "deduped_count": 10,
+  "removed_count": 0,
+  "dedupe_details": {
+    "removed_by_website": 0,
+    "removed_by_phone_number": 0,
+    "removed_by_fingerprint": 0
+  },
+  "records": [
+    {
+      "phone_number": "+447553133043",
+      "place_link": "https://www.google.com/maps/place/data=!3m1!4b1!4m2!3m1!1s0x47d8a5f8c85db2a9:0x113704861089a3c0",
+      "website": null,
+      "name": "River Restaurant"
+    },
+    {
+      "phone_number": "+442045384929",
+      "place_link": "https://www.google.com/maps/place/data=!3m1!4b1!4m2!3m1!1s0x47d8af38a33ab6fd:0x8a9b43c9a226d60",
+      "website": "https://nomnomnomfishandchips.com",
+      "name": "Nom Nom Nom"
+    },
+    {
+      "phone_number": "+442083129389",
+      "place_link": "https://www.google.com/maps/place/data=!3m1!4b1!4m2!3m1!1s0x47d8af42af02424f:0x6dc8a5b9590f8bfe",
+      "website": "https://oriental-takeaway.g4r.net",
+      "name": "Oriental Takeaway"
+    },
+    {
+      "phone_number": "+442083123005",
+      "place_link": "https://www.google.com/maps/place/data=!3m1!4b1!4m2!3m1!1s0x47d8af14411a7689:0xe116c2ef18e66b1c",
+      "website": "https://tajmahalabbeywood.co.uk",
+      "name": "The Taj Mahal Abbey Wood"
+    },
+    {
+      "phone_number": "+442045687932",
+      "place_link": "https://www.google.com/maps/place/data=!3m1!4b1!4m2!3m1!1s0x47d8aff76d8846c7:0x3b36f022842645aa",
+      "website": "https://www.heartandsoulflavour.co.uk",
+      "name": "Heart and Soul Flavour"
+    },
+    {
+      "phone_number": "+442030381219",
+      "place_link": "https://www.google.com/maps/place/data=!3m1!4b1!4m2!3m1!1s0x47d8af50694c13dd:0x4341575f204638b5",
+      "website": "https://www.kfc.co.uk",
+      "name": "KFC Thamesmead - Cannon Retail Park"
+    },
+    {
+      "phone_number": "+18453143606",
+      "place_link": "https://www.google.com/maps/place/data=!3m1!4b1!4m2!3m1!1s0x89c25bfdae6d0121:0x94b525bfc18d4690",
+      "website": "https://www.elephantdistrict.com",
+      "name": "Elephant District"
+    },
+    {
+      "phone_number": "+442083124188",
+      "place_link": "https://www.google.com/maps/place/data=!3m1!4b1!4m2!3m1!1s0x47d8af5a8aa0e6af:0x25d4a84eff07c054",
+      "website": null,
+      "name": "Food Angels"
+    },
+    {
+      "phone_number": "+442083121491",
+      "place_link": "https://www.google.com/maps/place/data=!3m1!4b1!4m2!3m1!1s0x47d8af500b7d4527:0xd0409c99a153d550",
+      "website": "https://www.mcdonalds.com",
+      "name": "McDonald's"
+    },
+    {
+      "phone_number": "+442083113700",
+      "place_link": "https://www.google.com/maps/place/data=!3m1!4b1!4m2!3m1!1s0x47d8af5a8aa0e6af:0x26d268aa59e84920",
+      "website": "https://www.pizzahut.co.uk",
+      "name": "Pizza Hut Thamesmead"
+    }
+  ]
+}
